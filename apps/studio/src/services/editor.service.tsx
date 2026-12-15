@@ -372,11 +372,10 @@ export class EditorService extends AbstractService {
 
     debugLog('editor', 'importFromURL', url);
 
-    const currentUrl = globalThis.location.href.split('?')[0];
-    globalThis.history.pushState({}, '', `${currentUrl}?url=${url}`);
-
     return fetchText(url)
       .then(async text => {
+        const currentUrl = globalThis.location.href.split('?')[0];
+        globalThis.history.pushState({}, '', `${currentUrl}?url=${encodeURIComponent(url)}`);
         const language = this.inferLanguageFromUri(url, text);
         const projectRoot = (() => {
           try {
@@ -538,13 +537,13 @@ export class EditorService extends AbstractService {
   async exportAsURL() {
     try {
       const file = filesState.getState().files['asyncapi'];
-      const shareID = await fetch('/share', {
+      const shareID = await fetchText('/share', {
         method: 'POST',
         headers: {
           'Content-Type': 'application/json',
         },
         body: JSON.stringify({ content: file.content }),
-      }).then(res => res.text());
+      });
       return `${globalThis.location.origin}/?share=${shareID}`;
     } catch (err) {
       console.error(err);

@@ -7,8 +7,8 @@
  * confusing YAML/JSON parser error. This helper fails early with a readable
  * message instead.
  */
-export async function fetchText(url: string): Promise<string> {
-  const response = await fetch(url);
+export async function fetchText(url: string, init?: RequestInit): Promise<string> {
+  const response = init ? await fetch(url, init) : await fetch(url);
   if (!response.ok) {
     throw new Error(`Failed to fetch ${url}: ${response.status} ${response.statusText}`.trim());
   }
