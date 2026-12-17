@@ -1,6 +1,7 @@
 /* global globalThis */
 
 import React, { useMemo, useState } from 'react';
+import toast from 'react-hot-toast';
 import { VscChevronDown, VscChevronRight, VscFile, VscFolder, VscFolderOpened, VscGlobe } from 'react-icons/vsc';
 
 import { useServices } from '@/services';
@@ -356,7 +357,13 @@ export const FileTreeView: React.FC<FileTreeViewProps> = ({
         key={node.path}
         type="button"
         disabled={fileTreeLoading}
-        onClick={() => fileUri && editorSvc.switchToFile(fileUri)}
+        onClick={() => {
+          if (!fileUri) return;
+          editorSvc.switchToFile(fileUri).catch((err) => {
+            console.error(err);
+            toast.error(err instanceof Error ? err.message : 'Failed to open file.');
+          });
+        }}
         className={`flex w-full items-center py-1 pr-2 text-left text-xs ${
           isActive ? 'bg-pink-900/40 border-l-2 border-pink-500 text-white' : 'text-gray-200 hover:bg-gray-900'
         } ${fileTreeLoading ? 'opacity-50 cursor-not-allowed' : ''}`}

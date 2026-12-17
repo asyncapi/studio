@@ -10,6 +10,7 @@ import toast from 'react-hot-toast';
 
 import { BrowserNotSupportedModal } from '@/components/Modals';
 import { debugError, debugLog } from '@/helpers/debug';
+import { fetchText } from '@/helpers/fetch-text';
 import { appState, documentsState, filesState } from '@/state';
 import { DirectoryHandle, FileHandle } from '@/helpers/file-system-access.types';
 
@@ -145,7 +146,7 @@ export class EditorService extends AbstractService {
         content = await file.text();
       }
       if (!content && (/^https?:\/\//).test(uri)) {
-        content = await fetch(uri).then((res) => res.text());
+        content = await fetchText(uri);
       }
 
       if (typeof content !== 'string') {
@@ -371,12 +372,10 @@ export class EditorService extends AbstractService {
 
     debugLog('editor', 'importFromURL', url);
 
-    const currentUrl = globalThis.location.href.split('?')[0];
-    globalThis.history.pushState({}, '', `${currentUrl}?url=${url}`);
-
-    return fetch(url)
-      .then(res => res.text())
+    return fetchText(url)
       .then(async text => {
+        const currentUrl = globalThis.location.href.split('?')[0];
+        globalThis.history.pushState({}, '', `${currentUrl}?url=${encodeURIComponent(url)}`);
         const language = this.inferLanguageFromUri(url, text);
         const projectRoot = (() => {
           try {
@@ -538,13 +537,13 @@ export class EditorService extends AbstractService {
   async exportAsURL() {
     try {
       const file = filesState.getState().files['asyncapi'];
-      const shareID = await fetch('/share', {
+      const shareID = await fetchText('/share', {
         method: 'POST',
         headers: {
           'Content-Type': 'application/json',
         },
         body: JSON.stringify({ content: file.content }),
-      }).then(res => res.text());
+      });
       return `${globalThis.location.origin}/?share=${shareID}`;
     } catch (err) {
       console.error(err);
