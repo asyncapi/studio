@@ -105,13 +105,13 @@ importers:
         version: 7.6.18(@types/react-dom@18.2.7)(@types/react@18.2.18)(react-dom@18.2.0(react@18.2.0))(react@18.2.0)
       '@storybook/preset-create-react-app':
         specifier: ^7.6.18
-        version: 7.6.18(@babel/core@7.17.4)(react-refresh@0.14.2)(react-scripts@5.0.1(@babel/plugin-syntax-flow@7.29.7(@babel/core@7.17.4))(@babel/plugin-transform-react-jsx@7.29.7(@babel/core@7.17.4))(@swc/core@1.7.26(@swc/helpers@0.5.15))(@types/babel__core@7.20.5)(esbuild@0.18.20)(eslint@8.57.1)(react@18.2.0)(ts-node@10.9.1(@swc/core@1.7.26(@swc/helpers@0.5.15))(@types/node@26.6.6)(typescript@5.1.6))(type-fest@2.19.0)(typescript@5.1.6)(webpack-hot-middleware@2.26.1)(yaml@2.5.1))(type-fest@2.19.0)(typescript@5.1.6)(webpack-dev-server@4.15.2(webpack@5.105.0(@swc/core@1.7.26(@swc/helpers@0.5.15))(esbuild@0.18.20)))(webpack-hot-middleware@2.26.1)(webpack@5.105.0(@swc/core@1.7.26(@swc/helpers@0.5.15))(esbuild@0.18.20))
+        version: 7.6.18(@babel/core@7.17.4)(react-refresh@0.14.2)(react-scripts@5.0.1(@babel/plugin-syntax-flow@7.29.7(@babel/core@7.17.4))(@babel/plugin-transform-react-jsx@7.29.7(@babel/core@7.17.4))(@swc/core@1.7.26(@swc/helpers@0.5.15))(@types/babel__core@7.20.5)(esbuild@0.18.20)(eslint@8.57.1)(react@18.2.0)(ts-node@10.9.1(@swc/core@1.7.26(@swc/helpers@0.5.15))(@types/node@26.6.6)(typescript@5.1.6))(type-fest@5.10.0)(typescript@5.1.6)(webpack-hot-middleware@2.26.1)(yaml@2.5.1))(type-fest@5.10.0)(typescript@5.1.6)(webpack-dev-server@4.15.2(webpack@5.105.0(@swc/core@1.7.26(@swc/helpers@0.5.15))(esbuild@0.18.20)))(webpack-hot-middleware@2.26.1)(webpack@5.105.0(@swc/core@1.7.26(@swc/helpers@0.5.15))(esbuild@0.18.20))
       '@storybook/react':
         specifier: ^7.6.20
         version: 7.6.20(react-dom@18.2.0(react@18.2.0))(react@18.2.0)(typescript@5.1.6)
       '@storybook/react-webpack5':
         specifier: ^7.6.18
-        version: 7.6.18(@babel/core@7.17.4)(@swc/core@1.7.26(@swc/helpers@0.5.15))(@swc/helpers@0.5.15)(esbuild@0.18.20)(react-dom@18.2.0(react@18.2.0))(react@18.2.0)(type-fest@2.19.0)(typescript@5.1.6)(webpack-dev-server@4.15.2(webpack@5.105.0(@swc/core@1.7.26(@swc/helpers@0.5.15))(esbuild@0.18.20)))(webpack-hot-middleware@2.26.1)
+        version: 7.6.18(@babel/core@7.17.4)(@swc/core@1.7.26(@swc/helpers@0.5.15))(@swc/helpers@0.5.15)(esbuild@0.18.20)(react-dom@18.2.0(react@18.2.0))(react@18.2.0)(type-fest@5.10.0)(typescript@5.1.6)(webpack-dev-server@4.15.2(webpack@5.105.0(@swc/core@1.7.26(@swc/helpers@0.5.15))(esbuild@0.18.20)))(webpack-hot-middleware@2.26.1)
       '@storybook/test':
         specifier: ^7.6.18
         version: 7.6.18
@@ -182,8 +182,8 @@ importers:
         specifier: ^4.0.1
         version: 4.0.1
       '@asyncapi/react-component':
-        specifier: ^3.3.1
-        version: 3.3.1(react-dom@18.2.0(react@18.2.0))(react@18.2.0)
+        specifier: ^3.3.2
+        version: 3.3.2(react-dom@18.2.0(react@18.2.0))(react@18.2.0)
       '@asyncapi/specs':
         specifier: ^6.11.1
         version: 6.11.1
@@ -658,8 +658,8 @@ packages:
       Project is archived. See https://github.com/asyncapi-archived-repos/raml-dt-schema-parser
       .
 
-  '@asyncapi/react-component@3.3.1':
-    resolution: {integrity: sha512-9Anpkz7BHAyBpBC7grfBKjAEWx8fSzujFWeCBGK3Wc+jDNLDjMF87gFLS6n/yrJrsAI/ZutJQulf29L1DDYohA==}
+  '@asyncapi/react-component@3.3.2':
+    resolution: {integrity: sha512-4qcY4gwVjnnQC+/xFi/s8p3E1RrLkKQzhIzSTHXsa2kpq1C3J8VMaXOtUyYOgW6ALwEU0fKpydswBlGwE4FZxw==}
     peerDependencies:
       react: '>=18.0.0'
       react-dom: '>=18.0.0'
@@ -13159,18 +13159,6 @@ packages:
       utf-8-validate:
         optional: true
 
-  ws@8.21.3:
-    resolution: {integrity: sha512-201TZ/kPWxoPr/OKWjquZR1SWKXcvxdH+e1xrx89b3YbmzLMFCLfnaG1HFIgWzJOEWZ7MvpK++odZufgYR50Rw==}
-    engines: {node: '>=10.0.0'}
-    peerDependencies:
-      bufferutil: ^4.0.1
-      utf-8-validate: '>=5.0.2'
-    peerDependenciesMeta:
-      bufferutil:
-        optional: true
-      utf-8-validate:
-        optional: true
-
   ws@8.22.2:
     resolution: {integrity: sha512-/rEZ2ejown2N5gxVTHUu9bVVC7ttu0/Tgzf5hbTOixR3Fs7mbbXgn2DbdbcKgJOmpQMtrIUWivtYuVMnp/W/yA==}
     engines: {node: '>=10.0.0'}
@@ -13452,7 +13440,7 @@ snapshots:
     dependencies:
       '@asyncapi/generator-react-sdk': 1.1.2(@types/babel__core@7.20.5)
       '@asyncapi/parser': 3.6.2
-      '@asyncapi/react-component': 3.3.1(react-dom@18.3.1(react@18.3.1))(react@18.3.1)
+      '@asyncapi/react-component': 3.3.2(react-dom@18.3.1(react@18.3.1))(react@18.3.1)
       highlight.js: 10.7.3
       puppeteer: 24.31.0(typescript@5.1.6)
       react: 18.3.1
@@ -13728,7 +13716,7 @@ snapshots:
     transitivePeerDependencies:
       - encoding
 
-  '@asyncapi/react-component@3.3.1(react-dom@18.2.0(react@18.2.0))(react@18.2.0)':
+  '@asyncapi/react-component@3.3.2(react-dom@18.2.0(react@18.2.0))(react@18.2.0)':
     dependencies:
       '@asyncapi/avro-schema-parser': 3.1.0(@asyncapi/parser@3.6.6)
       '@asyncapi/converter': 2.0.2
@@ -13751,7 +13739,7 @@ snapshots:
       - supports-color
       - utf-8-validate
 
-  '@asyncapi/react-component@3.3.1(react-dom@18.3.1(react@18.3.1))(react@18.3.1)':
+  '@asyncapi/react-component@3.3.2(react-dom@18.3.1(react@18.3.1))(react@18.3.1)':
     dependencies:
       '@asyncapi/avro-schema-parser': 3.1.0(@asyncapi/parser@3.6.6)
       '@asyncapi/converter': 2.0.2
@@ -18264,7 +18252,7 @@ snapshots:
   '@pkgjs/parseargs@0.11.0':
     optional: true
 
-  '@pmmmwh/react-refresh-webpack-plugin@0.5.15(react-refresh@0.14.2)(type-fest@2.19.0)(webpack-dev-server@4.15.2(webpack@5.105.0(@swc/core@1.7.26(@swc/helpers@0.5.15))(esbuild@0.18.20)))(webpack-hot-middleware@2.26.1)(webpack@5.105.0(@swc/core@1.7.26(@swc/helpers@0.5.15))(esbuild@0.18.20))':
+  '@pmmmwh/react-refresh-webpack-plugin@0.5.15(react-refresh@0.14.2)(type-fest@5.10.0)(webpack-dev-server@4.15.2(webpack@5.105.0(@swc/core@1.7.26(@swc/helpers@0.5.15))(esbuild@0.18.20)))(webpack-hot-middleware@2.26.1)(webpack@5.105.0(@swc/core@1.7.26(@swc/helpers@0.5.15))(esbuild@0.18.20))':
     dependencies:
       ansi-html: 0.0.9
       core-js-pure: 3.38.1
@@ -18276,11 +18264,11 @@ snapshots:
       source-map: 0.7.6
       webpack: 5.105.0(@swc/core@1.7.26(@swc/helpers@0.5.15))(esbuild@0.18.20)
     optionalDependencies:
-      type-fest: 2.19.0
+      type-fest: 5.10.0
       webpack-dev-server: 4.15.2(webpack@5.105.0(@swc/core@1.7.26(@swc/helpers@0.5.15))(esbuild@0.18.20))
       webpack-hot-middleware: 2.26.1
 
-  '@pmmmwh/react-refresh-webpack-plugin@0.5.17(react-refresh@0.11.0)(type-fest@2.19.0)(webpack-dev-server@4.15.2(webpack@5.112.2(@swc/core@1.7.26(@swc/helpers@0.5.15))(esbuild@0.18.20)(postcss@8.4.31)))(webpack-hot-middleware@2.26.1)(webpack@5.112.2(@swc/core@1.7.26(@swc/helpers@0.5.15))(esbuild@0.18.20)(postcss@8.4.31))':
+  '@pmmmwh/react-refresh-webpack-plugin@0.5.17(react-refresh@0.11.0)(type-fest@5.10.0)(webpack-dev-server@4.15.2(webpack@5.112.2(@swc/core@1.7.26(@swc/helpers@0.5.15))(esbuild@0.18.20)(postcss@8.4.31)))(webpack-hot-middleware@2.26.1)(webpack@5.112.2(@swc/core@1.7.26(@swc/helpers@0.5.15))(esbuild@0.18.20)(postcss@8.4.31))':
     dependencies:
       ansi-html: 0.0.9
       core-js-pure: 3.51.0
@@ -18292,7 +18280,7 @@ snapshots:
       source-map: 0.7.6
       webpack: 5.112.2(@swc/core@1.7.26(@swc/helpers@0.5.15))(esbuild@0.18.20)(postcss@8.4.31)
     optionalDependencies:
-      type-fest: 2.19.0
+      type-fest: 5.10.0
       webpack-dev-server: 4.15.2(webpack@5.112.2(@swc/core@1.7.26(@swc/helpers@0.5.15))(esbuild@0.18.20)(postcss@8.4.31))
       webpack-hot-middleware: 2.26.1
 
@@ -18720,7 +18708,7 @@ snapshots:
 
   '@radix-ui/react-toggle@1.0.3(@types/react-dom@18.2.7)(@types/react@18.2.18)(react-dom@18.2.0(react@18.2.0))(react@18.2.0)':
     dependencies:
-      '@babel/runtime': 7.29.7
+      '@babel/runtime': 7.29.13
       '@radix-ui/primitive': 1.0.1
       '@radix-ui/react-primitive': 1.0.3(@types/react-dom@18.2.7)(@types/react@18.2.18)(react-dom@18.2.0(react@18.2.0))(react@18.2.0)
       '@radix-ui/react-use-controllable-state': 1.0.1(@types/react@18.2.18)(react@18.2.0)
@@ -20037,16 +20025,16 @@ snapshots:
 
   '@storybook/postinstall@7.6.20': {}
 
-  '@storybook/preset-create-react-app@7.6.18(@babel/core@7.17.4)(react-refresh@0.14.2)(react-scripts@5.0.1(@babel/plugin-syntax-flow@7.29.7(@babel/core@7.17.4))(@babel/plugin-transform-react-jsx@7.29.7(@babel/core@7.17.4))(@swc/core@1.7.26(@swc/helpers@0.5.15))(@types/babel__core@7.20.5)(esbuild@0.18.20)(eslint@8.57.1)(react@18.2.0)(ts-node@10.9.1(@swc/core@1.7.26(@swc/helpers@0.5.15))(@types/node@26.6.6)(typescript@5.1.6))(type-fest@2.19.0)(typescript@5.1.6)(webpack-hot-middleware@2.26.1)(yaml@2.5.1))(type-fest@2.19.0)(typescript@5.1.6)(webpack-dev-server@4.15.2(webpack@5.105.0(@swc/core@1.7.26(@swc/helpers@0.5.15))(esbuild@0.18.20)))(webpack-hot-middleware@2.26.1)(webpack@5.105.0(@swc/core@1.7.26(@swc/helpers@0.5.15))(esbuild@0.18.20))':
+  '@storybook/preset-create-react-app@7.6.18(@babel/core@7.17.4)(react-refresh@0.14.2)(react-scripts@5.0.1(@babel/plugin-syntax-flow@7.29.7(@babel/core@7.17.4))(@babel/plugin-transform-react-jsx@7.29.7(@babel/core@7.17.4))(@swc/core@1.7.26(@swc/helpers@0.5.15))(@types/babel__core@7.20.5)(esbuild@0.18.20)(eslint@8.57.1)(react@18.2.0)(ts-node@10.9.1(@swc/core@1.7.26(@swc/helpers@0.5.15))(@types/node@26.6.6)(typescript@5.1.6))(type-fest@5.10.0)(typescript@5.1.6)(webpack-hot-middleware@2.26.1)(yaml@2.5.1))(type-fest@5.10.0)(typescript@5.1.6)(webpack-dev-server@4.15.2(webpack@5.105.0(@swc/core@1.7.26(@swc/helpers@0.5.15))(esbuild@0.18.20)))(webpack-hot-middleware@2.26.1)(webpack@5.105.0(@swc/core@1.7.26(@swc/helpers@0.5.15))(esbuild@0.18.20))':
     dependencies:
       '@babel/core': 7.17.4
-      '@pmmmwh/react-refresh-webpack-plugin': 0.5.15(react-refresh@0.14.2)(type-fest@2.19.0)(webpack-dev-server@4.15.2(webpack@5.105.0(@swc/core@1.7.26(@swc/helpers@0.5.15))(esbuild@0.18.20)))(webpack-hot-middleware@2.26.1)(webpack@5.105.0(@swc/core@1.7.26(@swc/helpers@0.5.15))(esbuild@0.18.20))
+      '@pmmmwh/react-refresh-webpack-plugin': 0.5.15(react-refresh@0.14.2)(type-fest@5.10.0)(webpack-dev-server@4.15.2(webpack@5.105.0(@swc/core@1.7.26(@swc/helpers@0.5.15))(esbuild@0.18.20)))(webpack-hot-middleware@2.26.1)(webpack@5.105.0(@swc/core@1.7.26(@swc/helpers@0.5.15))(esbuild@0.18.20))
       '@storybook/react-docgen-typescript-plugin': 1.0.6--canary.9.0c3f3b7.0(typescript@5.1.6)(webpack@5.105.0(@swc/core@1.7.26(@swc/helpers@0.5.15))(esbuild@0.18.20))
       '@storybook/types': 7.6.18
       '@types/babel__core': 7.20.5
       '@types/semver': 7.5.8
       pnp-webpack-plugin: 1.7.0(typescript@5.1.6)
-      react-scripts: 5.0.1(@babel/plugin-syntax-flow@7.29.7(@babel/core@7.17.4))(@babel/plugin-transform-react-jsx@7.29.7(@babel/core@7.17.4))(@swc/core@1.7.26(@swc/helpers@0.5.15))(@types/babel__core@7.20.5)(esbuild@0.18.20)(eslint@8.57.1)(react@18.2.0)(ts-node@10.9.1(@swc/core@1.7.26(@swc/helpers@0.5.15))(@types/node@26.6.6)(typescript@5.1.6))(type-fest@2.19.0)(typescript@5.1.6)(webpack-hot-middleware@2.26.1)(yaml@2.5.1)
+      react-scripts: 5.0.1(@babel/plugin-syntax-flow@7.29.7(@babel/core@7.17.4))(@babel/plugin-transform-react-jsx@7.29.7(@babel/core@7.17.4))(@swc/core@1.7.26(@swc/helpers@0.5.15))(@types/babel__core@7.20.5)(esbuild@0.18.20)(eslint@8.57.1)(react@18.2.0)(ts-node@10.9.1(@swc/core@1.7.26(@swc/helpers@0.5.15))(@types/node@26.6.6)(typescript@5.1.6))(type-fest@5.10.0)(typescript@5.1.6)(webpack-hot-middleware@2.26.1)(yaml@2.5.1)
       semver: 7.6.3
     transitivePeerDependencies:
       - '@types/webpack'
@@ -20060,11 +20048,11 @@ snapshots:
       - webpack-hot-middleware
       - webpack-plugin-serve
 
-  '@storybook/preset-react-webpack@7.6.18(@babel/core@7.17.4)(@swc/core@1.7.26(@swc/helpers@0.5.15))(esbuild@0.18.20)(react-dom@18.2.0(react@18.2.0))(react@18.2.0)(type-fest@2.19.0)(typescript@5.1.6)(webpack-dev-server@4.15.2(webpack@5.105.0(@swc/core@1.7.26(@swc/helpers@0.5.15))(esbuild@0.18.20)))(webpack-hot-middleware@2.26.1)':
+  '@storybook/preset-react-webpack@7.6.18(@babel/core@7.17.4)(@swc/core@1.7.26(@swc/helpers@0.5.15))(esbuild@0.18.20)(react-dom@18.2.0(react@18.2.0))(react@18.2.0)(type-fest@5.10.0)(typescript@5.1.6)(webpack-dev-server@4.15.2(webpack@5.105.0(@swc/core@1.7.26(@swc/helpers@0.5.15))(esbuild@0.18.20)))(webpack-hot-middleware@2.26.1)':
     dependencies:
       '@babel/preset-flow': 7.24.7(@babel/core@7.17.4)
       '@babel/preset-react': 7.28.5(@babel/core@7.17.4)
-      '@pmmmwh/react-refresh-webpack-plugin': 0.5.15(react-refresh@0.14.2)(type-fest@2.19.0)(webpack-dev-server@4.15.2(webpack@5.105.0(@swc/core@1.7.26(@swc/helpers@0.5.15))(esbuild@0.18.20)))(webpack-hot-middleware@2.26.1)(webpack@5.105.0(@swc/core@1.7.26(@swc/helpers@0.5.15))(esbuild@0.18.20))
+      '@pmmmwh/react-refresh-webpack-plugin': 0.5.15(react-refresh@0.14.2)(type-fest@5.10.0)(webpack-dev-server@4.15.2(webpack@5.105.0(@swc/core@1.7.26(@swc/helpers@0.5.15))(esbuild@0.18.20)))(webpack-hot-middleware@2.26.1)(webpack@5.105.0(@swc/core@1.7.26(@swc/helpers@0.5.15))(esbuild@0.18.20))
       '@storybook/core-webpack': 7.6.18
       '@storybook/docs-tools': 7.6.18
       '@storybook/node-logger': 7.6.18
@@ -20175,10 +20163,10 @@ snapshots:
       react: 18.2.0
       react-dom: 18.2.0(react@18.2.0)
 
-  '@storybook/react-webpack5@7.6.18(@babel/core@7.17.4)(@swc/core@1.7.26(@swc/helpers@0.5.15))(@swc/helpers@0.5.15)(esbuild@0.18.20)(react-dom@18.2.0(react@18.2.0))(react@18.2.0)(type-fest@2.19.0)(typescript@5.1.6)(webpack-dev-server@4.15.2(webpack@5.105.0(@swc/core@1.7.26(@swc/helpers@0.5.15))(esbuild@0.18.20)))(webpack-hot-middleware@2.26.1)':
+  '@storybook/react-webpack5@7.6.18(@babel/core@7.17.4)(@swc/core@1.7.26(@swc/helpers@0.5.15))(@swc/helpers@0.5.15)(esbuild@0.18.20)(react-dom@18.2.0(react@18.2.0))(react@18.2.0)(type-fest@5.10.0)(typescript@5.1.6)(webpack-dev-server@4.15.2(webpack@5.105.0(@swc/core@1.7.26(@swc/helpers@0.5.15))(esbuild@0.18.20)))(webpack-hot-middleware@2.26.1)':
     dependencies:
       '@storybook/builder-webpack5': 7.6.18(@swc/helpers@0.5.15)(esbuild@0.18.20)(typescript@5.1.6)
-      '@storybook/preset-react-webpack': 7.6.18(@babel/core@7.17.4)(@swc/core@1.7.26(@swc/helpers@0.5.15))(esbuild@0.18.20)(react-dom@18.2.0(react@18.2.0))(react@18.2.0)(type-fest@2.19.0)(typescript@5.1.6)(webpack-dev-server@4.15.2(webpack@5.105.0(@swc/core@1.7.26(@swc/helpers@0.5.15))(esbuild@0.18.20)))(webpack-hot-middleware@2.26.1)
+      '@storybook/preset-react-webpack': 7.6.18(@babel/core@7.17.4)(@swc/core@1.7.26(@swc/helpers@0.5.15))(esbuild@0.18.20)(react-dom@18.2.0(react@18.2.0))(react@18.2.0)(type-fest@5.10.0)(typescript@5.1.6)(webpack-dev-server@4.15.2(webpack@5.105.0(@swc/core@1.7.26(@swc/helpers@0.5.15))(esbuild@0.18.20)))(webpack-hot-middleware@2.26.1)
       '@storybook/react': 7.6.18(react-dom@18.2.0(react@18.2.0))(react@18.2.0)(typescript@5.1.6)
       '@types/node': 18.19.54
       react: 18.2.0
@@ -28234,7 +28222,7 @@ snapshots:
       devtools-protocol: 0.0.1521046
       typed-query-selector: 2.12.0
       webdriver-bidi-protocol: 0.3.9
-      ws: 8.21.3
+      ws: 8.22.2
     transitivePeerDependencies:
       - bare-abort-controller
       - bare-buffer
@@ -28484,10 +28472,10 @@ snapshots:
     optionalDependencies:
       '@types/react': 18.2.18
 
-  react-scripts@5.0.1(@babel/plugin-syntax-flow@7.29.7(@babel/core@7.17.4))(@babel/plugin-transform-react-jsx@7.29.7(@babel/core@7.17.4))(@swc/core@1.7.26(@swc/helpers@0.5.15))(@types/babel__core@7.20.5)(esbuild@0.18.20)(eslint@8.57.1)(react@18.2.0)(ts-node@10.9.1(@swc/core@1.7.26(@swc/helpers@0.5.15))(@types/node@26.6.6)(typescript@5.1.6))(type-fest@2.19.0)(typescript@5.1.6)(webpack-hot-middleware@2.26.1)(yaml@2.5.1):
+  react-scripts@5.0.1(@babel/plugin-syntax-flow@7.29.7(@babel/core@7.17.4))(@babel/plugin-transform-react-jsx@7.29.7(@babel/core@7.17.4))(@swc/core@1.7.26(@swc/helpers@0.5.15))(@types/babel__core@7.20.5)(esbuild@0.18.20)(eslint@8.57.1)(react@18.2.0)(ts-node@10.9.1(@swc/core@1.7.26(@swc/helpers@0.5.15))(@types/node@26.6.6)(typescript@5.1.6))(type-fest@5.10.0)(typescript@5.1.6)(webpack-hot-middleware@2.26.1)(yaml@2.5.1):
     dependencies:
       '@babel/core': 7.29.13
-      '@pmmmwh/react-refresh-webpack-plugin': 0.5.17(react-refresh@0.11.0)(type-fest@2.19.0)(webpack-dev-server@4.15.2(webpack@5.112.2(@swc/core@1.7.26(@swc/helpers@0.5.15))(esbuild@0.18.20)(postcss@8.4.31)))(webpack-hot-middleware@2.26.1)(webpack@5.112.2(@swc/core@1.7.26(@swc/helpers@0.5.15))(esbuild@0.18.20)(postcss@8.4.31))
+      '@pmmmwh/react-refresh-webpack-plugin': 0.5.17(react-refresh@0.11.0)(type-fest@5.10.0)(webpack-dev-server@4.15.2(webpack@5.112.2(@swc/core@1.7.26(@swc/helpers@0.5.15))(esbuild@0.18.20)(postcss@8.4.31)))(webpack-hot-middleware@2.26.1)(webpack@5.112.2(@swc/core@1.7.26(@swc/helpers@0.5.15))(esbuild@0.18.20)(postcss@8.4.31))
       '@svgr/webpack': 5.5.0
       babel-jest: 27.5.1(@babel/core@7.29.13)
       babel-loader: 8.4.1(@babel/core@7.29.13)(webpack@5.112.2(@swc/core@1.7.26(@swc/helpers@0.5.15))(esbuild@0.18.20)(postcss@8.4.31))
@@ -31253,8 +31241,6 @@ snapshots:
       async-limiter: 1.0.1
 
   ws@7.5.13: {}
-
-  ws@8.21.3: {}
 
   ws@8.22.2: {}
 
