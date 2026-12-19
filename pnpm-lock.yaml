@@ -182,8 +182,8 @@ importers:
         specifier: ^4.0.1
         version: 4.0.1
       '@asyncapi/react-component':
-        specifier: ^3.3.4
-        version: 3.3.4(react-dom@18.2.0(react@18.2.0))(react@18.2.0)
+        specifier: ^3.3.5
+        version: 3.3.5(react-dom@18.2.0(react@18.2.0))(react@18.2.0)
       '@asyncapi/specs':
         specifier: ^6.11.1
         version: 6.11.1
@@ -658,8 +658,8 @@ packages:
       Project is archived. See https://github.com/asyncapi-archived-repos/raml-dt-schema-parser
       .
 
-  '@asyncapi/react-component@3.3.4':
-    resolution: {integrity: sha512-jpz3eBLimn1VL3KpdroiOQX8Qyr5P4a9Lh5GbuHTO5uLE3nTCuir7UyAtbtuovjY3iZgL48vgAncXnNHxY/AJw==}
+  '@asyncapi/react-component@3.3.5':
+    resolution: {integrity: sha512-u8Ycm5lsXA4pwL55hQyIApUUW1l91HipJU3zO2toyKDzCnUbtOuLiGE7n9+HlJ0lEk6uQm7pa1Trb93EbjMbIg==}
     peerDependencies:
       react: '>=18.0.0'
       react-dom: '>=18.0.0'
@@ -13440,7 +13440,7 @@ snapshots:
     dependencies:
       '@asyncapi/generator-react-sdk': 1.1.2(@types/babel__core@7.20.5)
       '@asyncapi/parser': 3.6.2
-      '@asyncapi/react-component': 3.3.4(react-dom@18.3.1(react@18.3.1))(react@18.3.1)
+      '@asyncapi/react-component': 3.3.5(react-dom@18.3.1(react@18.3.1))(react@18.3.1)
       highlight.js: 10.7.3
       puppeteer: 24.31.0(typescript@5.1.6)
       react: 18.3.1
@@ -13716,7 +13716,7 @@ snapshots:
     transitivePeerDependencies:
       - encoding
 
-  '@asyncapi/react-component@3.3.4(react-dom@18.2.0(react@18.2.0))(react@18.2.0)':
+  '@asyncapi/react-component@3.3.5(react-dom@18.2.0(react@18.2.0))(react@18.2.0)':
     dependencies:
       '@asyncapi/avro-schema-parser': 3.1.0(@asyncapi/parser@3.6.6)
       '@asyncapi/converter': 2.0.2
@@ -13739,7 +13739,7 @@ snapshots:
       - supports-color
       - utf-8-validate
 
-  '@asyncapi/react-component@3.3.4(react-dom@18.3.1(react@18.3.1))(react@18.3.1)':
+  '@asyncapi/react-component@3.3.5(react-dom@18.3.1(react@18.3.1))(react@18.3.1)':
     dependencies:
       '@asyncapi/avro-schema-parser': 3.1.0(@asyncapi/parser@3.6.6)
       '@asyncapi/converter': 2.0.2
