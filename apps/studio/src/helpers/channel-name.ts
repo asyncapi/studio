@@ -27,7 +27,7 @@ function formatPulsarChannelName(channel: ChannelInterface): string | undefined 
     return undefined;
   }
 
-  const tenants = channel.servers().all().flatMap(server => {
+  const serverTenants = channel.servers().all().flatMap(server => {
     const pulsarServerBinding = server.bindings().all()
       .find(binding => binding.protocol() === 'pulsar')
       ?.value<PulsarServerBinding>();
@@ -35,6 +35,8 @@ function formatPulsarChannelName(channel: ChannelInterface): string | undefined 
 
     return isNonEmptyString(tenant) ? [tenant] : [];
   });
+  // Several servers may share the same tenant; only distinct tenants make the name ambiguous.
+  const tenants = Array.from(new Set(serverTenants));
 
   if (tenants.length !== 1) {
     return undefined;
